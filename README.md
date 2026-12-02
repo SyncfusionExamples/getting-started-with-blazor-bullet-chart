@@ -39,7 +39,12 @@ This sample demonstrates how to use the Syncfusion [Blazor Bullet Chart](https:/
 
 1. Open the repository folder in Visual Studio Code.
 2. Open an integrated terminal.
-3. Navigate to the repository root directory.
+3. Navigate to the `Server` project directory:
+
+```bash
+cd Server 
+```
+
 4. Restore project dependencies:
 
 ```bash
@@ -53,10 +58,6 @@ dotnet run
 ```
 
 6. Open the local URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-`Client/Pages/Index.razor` - Main sample page that renders the `SfBulletChart`, configures titles, value and target mappings, qualitative ranges, tooltip support, and local chart data.
 
 ## Support and Feedback
 
